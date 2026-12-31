@@ -8,4 +8,7 @@
 
 ## GitHub Pages
 
-저장소 루트의 `index.html`을 GitHub Pages가 자동으로 메인 페이지로 사용합니다.
+- 저장소: https://github.com/pjh790919-eng/A_01
+- 사이트: https://pjh790919-eng.github.io/A_01/
+
+루트의 `index.html`이 메인 페이지로 게시됩니다. 코드를 수정한 뒤 `git push`하면 몇 분 안에 반영됩니다.
