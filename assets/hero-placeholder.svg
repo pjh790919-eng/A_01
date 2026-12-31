@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="프로필 사진 자리">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2d3a"/>
+      <stop offset="100%" stop-color="#1a1d26"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="360" r="120" fill="none" stroke="#343848" stroke-width="2"/>
+  <path d="M220 720 Q400 560 580 720" fill="none" stroke="#343848" stroke-width="2"/>
+  <text x="400" y="860" text-anchor="middle" fill="#9a9faa" font-family="system-ui,sans-serif" font-size="28">사진을 추가하세요</text>
+</svg>
